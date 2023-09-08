@@ -6,6 +6,6 @@ Each component of RADICAL-Cybertools provides a well defined capability, such as
 
 There are two components of the RADICAL-Cybertools tutorial: the first is on RADICAL-Pilot, the second on Ensemble-Toolkit (EnTK). After an overview of RADICAL-Cybertools, we will discuss some basic features and usage of each of the RADICAL-Cybertools:
 
-1. An [overview] ([https://docs.google.com/presentation/d/16HBhuTvDn7onIpN109UNK1bjsPKAvAHIUxyqppXnqgA/edit#slide=id.g155c0045a3_8_3](https://docs.google.com/presentation/d/16HBhuTvDn7onIpN109UNK1bjsPKAvAHIUxyqppXnqgA/edit#slide=id.g155c0045a3_8_3)) of RADICAL-Cybertools
+1. An [overview]([https://docs.google.com/presentation/d/16HBhuTvDn7onIpN109UNK1bjsPKAvAHIUxyqppXnqgA/edit#slide=id.g155c0045a3_8_3](https://docs.google.com/presentation/d/16HBhuTvDn7onIpN109UNK1bjsPKAvAHIUxyqppXnqgA/edit#slide=id.g155c0045a3_8_3)) of RADICAL-Cybertools
 2. We will discuss how to get started with each Cybertool, followed by simple examples for RADICAL-Pilot and EnTK on Blue Waters.
 3. Suggestions for open ended exercises that will allow the participants to apply the tools and techniques learnt to their own scientific problems.
