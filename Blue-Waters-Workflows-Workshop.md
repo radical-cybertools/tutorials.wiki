@@ -9,3 +9,5 @@ There are two components of the RADICAL-Cybertools tutorial: the first is on RAD
 1. An [overview](https://docs.google.com/presentation/d/16HBhuTvDn7onIpN109UNK1bjsPKAvAHIUxyqppXnqgA/edit#slide=id.g155c0045a3_8_3) of RADICAL-Cybertools
 2. We will discuss how to get started with each Cybertool, followed by simple examples for RADICAL-Pilot and EnTK on Blue Waters.
 3. Suggestions for open ended exercises that will allow the participants to apply the tools and techniques learnt to their own scientific problems.
+
+[Click here](https://github.com/radical-cybertools/tutorials/wiki/2016:-Workflows@BW) to get started and for tutorial exercises.
