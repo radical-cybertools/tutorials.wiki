@@ -7,7 +7,8 @@
 In preparation to the hackathon, participants can review the RCT tutorials and exercises by launching a Docker container on their laptops/workstation.
 
 ```bash
-wget https://raw.githubusercontent.com/radical-cybertools/tutorials/main/docker/docker-compose.yaml
+git clone git@github.com:radical-cybertools/tutorials.git
+cd tutorials/docker
 export RCT_TUTORIAL_TAG=seavea-hackathon
 docker compose up -d
 docker compose logs -f rct-tutorials
