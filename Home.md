@@ -1,6 +1,6 @@
 # List of Tutorials and Workshops:
 
-* [CompBioMed/SEAVEA Hackathon 15 September 2023](SEAVEA-Hackathon)
+* [CompBioMed/SEAVEA Hackathon 15 September 2023](CompBioMed-SEAVEA-Hackathon)
 * [Exascale Computing Project--Industry Deep Dive: Workflows Session](https://docs.google.com/presentation/d/16kkYlU7zVjKYJbWOKWazGl9SlkbYBtXefiDsZXLBl7E/)
 * [ICEBERG Workshop](ICEBERG-Workshop)
 * [BioExcel - MolSSI Workshop on Workflows](https://bioexcel.eu/events/bioexcel-molssi-workshop-on-workflows-in-biomolecular-simulations/)
