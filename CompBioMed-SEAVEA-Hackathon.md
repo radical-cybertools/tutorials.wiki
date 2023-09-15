@@ -25,6 +25,8 @@ rct-tutorials  |      or http://127.0.0.1:8888/lab?token=9a128ef5b00e3377339bc25
 
 Copy the `http://127.0.0.1:8888/...` URI into your browser. That will start a JupyterLab instance in which you will find two getting started tutorials with they related exercises.
 
+[[images/hackathon_seavea_jupyterhub.png]]
+
 Once done, shutdown the JupyterLab instance from the File menu and then, back on the shell from which you launched `docker-compose` run the following commands to stop and remove the containers:
 
 ```
