@@ -8,7 +8,7 @@ Participants can access the RCT tutorials and exercises by launching a Docker co
 
 ```bash
 wget https://raw.githubusercontent.com/radical-cybertools/tutorials/main/docker/docker-compose.yaml
-RCT_TUTORIAL_TAG=seavea-hackathon
+export RCT_TUTORIAL_TAG=seavea-hackathon
 docker compose up -d
 docker compose logs -f rct-tutorials
 ```
