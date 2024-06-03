@@ -1,5 +1,6 @@
 # List of Tutorials and Workshops:
 
+* [CompBioMed/SEAVEA Hackathon 05 June 2024](CompBioMed-SEAVEA-Hackathon-2024)
 * [CompBioMed/SEAVEA Hackathon 15 September 2023](CompBioMed-SEAVEA-Hackathon)
 * [Exascale Computing Project--Industry Deep Dive: Workflows Session](https://docs.google.com/presentation/d/16kkYlU7zVjKYJbWOKWazGl9SlkbYBtXefiDsZXLBl7E/)
 * [ICEBERG Workshop](ICEBERG-Workshop)
