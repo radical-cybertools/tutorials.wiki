@@ -6,17 +6,20 @@
 # Workflow Mini-Apps: Evaluating Performance Reproducibility in Scientific Workflows
 
 ## Session 1
+_July 29, 9:00-10:15am PDT (12:00-1:15pm EDT)_
 
 - Overview of scientific workflows and reproducibility challenges (15 min, slides) - _link_
-- Workflow Mini-Apps Introduction (30 min, slides) - _link_
-- Workflow Mini-Apps Kernel API - wfMiniAPI library (30 min, tutorial) - _link_
-	- Source code - https://github.com/radical-cybertools/workflow-mini-apps/tree/Tutorial_reprod
+- Workflow Mini-Apps Introduction (15 min, slides) - _link_
+- Workflow Mini-Apps Kernel API - `wfMiniAPI` library (45 min, tutorial) - _link_
+	- Source code: https://github.com/radical-cybertools/workflow-mini-apps/tree/Tutorial_reprod
 	- Kernel API Reference
-	- Examples of Mini-Apps using wfMiniAPI library
+	- Examples of Mini-Apps using `wfMiniAPI` library
 
 ## Session 2
+_July 29, 10:45am-12:30pm PDT (1:45-3:30pm EDT)_
 
 - Building Workflow Mini-Apps
-	- Workflow Management Systems - RADICAL tools (25 min, tutorial) - _link_
-	- Examples of Workflow Mini-Apps (40 min, tutorial) - _link_
-- Reproducibility challenges solved with Workflow Mini-Apps (40 min, tutorial) - _link_
+	- Build an executable using `wfMiniAPI` library (20 min, tutorial) - _link_
+	- Workflow Management Systems - RADICAL & Parsl tools (20 min, tutorial) - _link_
+	- Examples of Workflow Mini-Apps (20 min, tutorial) - _link_
+- Reproducibility challenges solved with Workflow Mini-Apps (45 min, tutorial) - _link_
