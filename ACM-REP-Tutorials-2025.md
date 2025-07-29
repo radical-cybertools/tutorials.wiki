@@ -22,7 +22,7 @@ _July 29, 10:45am-12:30pm PDT (1:45-3:30pm EDT)_
 	- Build an executable using `wfMiniAPI` library (20 min, tutorial) - [link](https://colab.research.google.com/drive/1_somEEgDmVwKMZgoqnRRIhbLklWE8X5d)
 	- Workflow Management Systems - RADICAL & Parsl tools (20 min, tutorial) - [link1](https://colab.research.google.com/drive/1nHKwsc5wTU_0k0yfMwUKORU-bN7QgY_D), [link2](https://colab.research.google.com/drive/1nlmmIdTX8xC9SE-zNpF4bTvY2nFAps7A)
 	- Examples of Workflow Mini-Apps (20 min, tutorial) - [link](https://colab.research.google.com/drive/1_somEEgDmVwKMZgoqnRRIhbLklWE8X5d)
-- Reproducibility challenges solved with Workflow Mini-Apps (45 min, tutorial) - [link](https://colab.research.google.com/drive/1_somEEgDmVwKMZgoqnRRIhbLklWE8X5d)
+- Reproducibility challenges solved with Workflow Mini-Apps (45 min, tutorial) - [link1](https://colab.research.google.com/drive/1_somEEgDmVwKMZgoqnRRIhbLklWE8X5d), [link2](https://colab.research.google.com/drive/1aXMrMFvQGK-mUsC3TUgsZEa72XcyVtRt)
 
 
 ***
