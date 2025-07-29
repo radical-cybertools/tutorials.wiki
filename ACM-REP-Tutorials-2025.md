@@ -8,7 +8,7 @@
 ## Session 1
 _July 29, 9:00-10:15am PDT (12:00-1:15pm EDT)_
 
-- [Overview of scientific workflows and reproducibility challenges](https://docs.google.com/presentation/d/1ASf7w0L52NbVKkF1JFueNEDRDNGLxKDdKEqa7sXxC94/edit?usp=sharing) (15 min, slides) - 
+- [Overview of scientific workflows and reproducibility challenges](https://docs.google.com/presentation/d/1ASf7w0L52NbVKkF1JFueNEDRDNGLxKDdKEqa7sXxC94/edit?usp=sharing) (15 min, slides) 
 - Workflow Mini-Apps Introduction (15 min, slides) - _link_
 - Workflow Mini-Apps Kernel API - `wfMiniAPI` library (45 min, tutorial) - _link_
 	- Source code: https://github.com/radical-cybertools/workflow-mini-apps/tree/Tutorial_reprod
