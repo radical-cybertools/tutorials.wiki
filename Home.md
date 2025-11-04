@@ -1,5 +1,6 @@
 # List of Tutorials and Workshops:
 
+* [SEAVEA Hackathon 3-6 November 2025](SEAVEA-Hackathon-2025-Nov)
 * [ACM REP Tutorials 29-31 July 2025](ACM-REP-Tutorials-2025)
 * [SEAVEA Hackathon 7,10‐11 February 2025](SEAVEA-Hackathon-2025)
 * [CompBioMed/SEAVEA Hackathon 05 June 2024](CompBioMed-SEAVEA-Hackathon-2024)
