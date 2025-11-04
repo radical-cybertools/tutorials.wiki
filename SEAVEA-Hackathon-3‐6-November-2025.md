@@ -13,3 +13,7 @@ docker run --rm -it -p 8888:8888 radicalcybertools/tutorials:seavea-hackathon-20
 ```
 
 Reference: https://github.com/radical-cybertools/tutorials/tree/main/src/seavea-hackathon-2025-nov. 
+
+# RADICAL Stack Layers
+
+<img src="https://github.com/user-attachments/assets/f9ae6648-da22-4a24-a1f7-b69f0b8f3c42" alt="RADICAL tools" width="750">
